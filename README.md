@@ -58,12 +58,4 @@ pip install -r requirements.txt
 
 ---
 
-## License
 
-MIT License
-
----
-
-If you want, I can make an **even prettier version with badges, GIF placeholders, and direct links** to make it look professional on GitHub.
-
-Do you want me to do that?
